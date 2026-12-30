@@ -4,9 +4,7 @@ import './index.css'
 import App from './App.jsx'
 
 createRoot(document.getElementById('root')).render(
-	<StrictMode>
-		<BrowserRouter basename='/Quiz_app'>
-			<App />
-		</BrowserRouter>
-	</StrictMode>
+    <StrictMode>
+        <App />
+    </StrictMode>
 )
